@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 
 import { useTheme } from "./context/ThemeContext.jsx";
+import AwsInsightsPanel from "./components/AwsInsightsPanel.jsx";
 
 import "./App.css";
 
@@ -224,6 +225,9 @@ function App() {
           </div>
 
         </section>
+
+        {/* AWS Cloudscape Insights */}
+        <AwsInsightsPanel />
 
       </main>
 

@@ -11,6 +11,7 @@ import Wishlist from "./pages/Wishlist.jsx";
 import { WishlistProvider } from "./context/WishlistContext.jsx";
 import { ThemeProvider } from "./context/ThemeContext.jsx";
 
+import "@cloudscape-design/global-styles/index.css";
 import "./index.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
