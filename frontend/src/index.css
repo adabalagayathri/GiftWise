@@ -1,0 +1,223 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+/* =====================================
+   GIFTWISE THEME VARIABLES
+===================================== */
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --page-bg: #fffaf7;
+  --surface: #ffffff;
+  --surface-soft: #fff7f7;
+  --hero-bg: linear-gradient(120deg, #fff0ed, #f8eaf2, #f2e9ff);
+  --card-image-bg: linear-gradient(135deg, #fce8ed, #f0e5fa);
+  --input-bg: #fffaf8;
+
+  --text-primary: #392b3b;
+  --text-secondary: #817580;
+
+  --accent: #a34e76;
+  --accent-hover: #823b60;
+  --accent-soft: #fff0f5;
+
+  --border-color: #f0e1e8;
+  --shadow: 0 15px 45px rgba(163, 78, 118, 0.12);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --page-bg: #17131d;
+  --surface: #241c2b;
+  --surface-soft: #2d2235;
+  --hero-bg: linear-gradient(120deg, #291c2b, #302035, #252039);
+  --card-image-bg: linear-gradient(135deg, #49304a, #392b50);
+  --input-bg: #302539;
+
+  --text-primary: #f8edf7;
+  --text-secondary: #c4b3c6;
+
+  --accent: #e49ac0;
+  --accent-hover: #c875a2;
+  --accent-soft: #493044;
+
+  --border-color: #49364b;
+  --shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+}
+
+/* =====================================
+   GLOBAL RESET
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background: var(--page-bg);
+  color: var(--text-primary);
+  transition: background 0.25s ease, color 0.25s ease;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  border: none;
+  text-align: left;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+/* =====================================
+   GLOBAL TYPOGRAPHY
+===================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-primary);
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+p,
+label,
+span {
+  transition: color 0.2s ease;
+}
+
+p {
+  color: inherit;
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--text-primary);
+}
+
+/* =====================================
+   THEME COLOR SUPPORT
+===================================== */
+
+.app,
+.preferences-page,
+.results-page,
+.wishlist-page {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+.navbar,
+footer,
+.categories,
+.preferences-form,
+.success-card,
+.preference-summary,
+.gift-card,
+.empty-results,
+.gift-filter-panel {
+  background: var(--surface);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+.hero {
+  background: var(--hero-bg);
+}
+
+.features,
+.category-card {
+  background: var(--surface-soft);
+}
+
+.hero h1,
+.section-heading h2,
+.preferences-heading h1,
+.results-heading h1,
+.feature h3,
+.success-card h2,
+.empty-results h2 {
+  color: var(--text-primary);
+}
+
+.hero h1 span,
+.preferences-heading h1 span,
+.results-heading h1 span {
+  color: var(--accent);
+}
+
+/* =====================================
+   FORM ELEMENTS
+===================================== */
+
+input,
+select,
+textarea {
+  color: var(--text-primary);
+  background: var(--input-bg);
+  border-color: var(--border-color);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-secondary);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* =====================================
+   RESPONSIVE GLOBAL FIX
+===================================== */
+
+@media (max-width: 750px) {
+  html,
+  body,
+  #root {
+    width: 100%;
+  }
+}
